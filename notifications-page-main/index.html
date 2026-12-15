@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Notifications page</title>
+</head>
+<body>
+
+  <main class="card">
+    <header class="card__header">
+      <h1 class="card__title">
+        Notifications
+        <span id="unread-count" class="badge" aria-live="polite">3</span>
+      </h1>
+      <button id="mark-all" class="mark-all" type="button">Mark all as read</button>
+    </header>
+
+    <ul class="list">
+      <li class="notification notification--unread" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-mark-webber.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Mark Webber</a>
+            reacted to your recent post
+            <a href="#" class="post">My first tournament today!</a>
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">1m ago</p>
+        </div>
+      </li>
+
+      <li class="notification notification--unread" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-angela-gray.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Angela Gray</a>
+            followed you
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">5m ago</p>
+        </div>
+      </li>
+
+      <li class="notification notification--unread" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-jacob-thompson.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Jacob Thompson</a>
+            has joined your group
+            <a href="#" class="group">Chess Club</a>
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">1 day ago</p>
+        </div>
+      </li>
+
+      <li class="notification" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-rizky-hasanuddin.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Rizky Hasanuddin</a>
+            sent you a private message
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">5 days ago</p>
+          <p class="message">
+            Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and
+            I'm already having lots of fun and improving my game.
+          </p>
+        </div>
+      </li>
+
+      <li class="notification" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-kimberly-smith.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Kimberly Smith</a>
+            commented on your picture
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">1 week ago</p>
+        </div>
+        <img class="picture" src="./assets/images/image-chess.webp" alt="Chess picture">
+      </li>
+
+      <li class="notification" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-nathan-peterson.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Nathan Peterson</a>
+            reacted to your recent post
+            <a href="#" class="post">5 end-game strategies to increase your win rate</a>
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">2 weeks ago</p>
+        </div>
+      </li>
+
+      <li class="notification" tabindex="0">
+        <img class="avatar" src="./assets/images/avatar-anna-kim.webp" alt="">
+        <div class="content">
+          <p class="text">
+            <a href="#" class="name">Anna Kim</a>
+            left the group
+            <a href="#" class="group">Chess Club</a>
+            <span class="dot"><span class="sr-only">unread</span></span>
+          </p>
+          <p class="time">2 weeks ago</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
